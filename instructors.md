@@ -22,14 +22,12 @@ description: A listing of all the course staff members.
 {{ staffer }}
 {% endfor %}
 ## Keynote
-Coming soon!
 {% assign keynote = site.instructors | where: 'role', 'Keynote' %}
 {% for staffer in keynote %}
 {{ staffer }}
 {% endfor %}
 
 ## Instructors
-Coming soon!
 {% assign instructors = site.instructors | where: 'role', 'Instructor' %}
 {% for staffer in instructors %}
 {{ staffer }}
